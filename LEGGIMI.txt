@@ -1,0 +1,8 @@
+RISPARMI — app installabile su Android (PWA)
+
+1. Estrai i file ZIP e pubblicali su un hosting statico HTTPS.
+2. Apri l'indirizzo HTTPS in Chrome su Android.
+3. Dal menu ⋮ scegli "Installa app" o "Aggiungi a schermata Home".
+
+I movimenti e le categorie vengono salvati localmente nel browser.
+Non è collegata a banche e non gestisce pagamenti.
